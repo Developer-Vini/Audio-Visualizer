@@ -41,6 +41,8 @@ function draw() {
     animationId = requestAnimationFrame(draw);
 }
 
+
+
 audio.onplay = () => {
     if(!audioCtx){
         audioCtx = new AudioContext();
