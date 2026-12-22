@@ -9,9 +9,25 @@
 
 body{
     min-height: 100dvh;
-    display: grid;
-    place-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    /* place-items: center; */
     padding: 24px;
     background-color: #0a0a0a;
     color: white;
+}
+
+#file {
+    max-width: 100%;
+    color: gray;
+    font-size: 12px;
+    background-color: whitesmoke;
+    border: 1px solid #26262626;
+    margin-right: 12px;
+    padding: 6px 12px;
+    font: inherit;
+    cursor: pointer;
 }
