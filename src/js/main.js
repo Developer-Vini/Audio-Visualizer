@@ -35,7 +35,8 @@ function draw() {
     for(let i = 0; i < data.length; i++){
         const height = (data[i] / 255) * SCREEN_HEIGHT;
 
-        context.fillRect(i * barWidth, SCREEN_HEIGHT - height, Math.max(1, barWidth - 1), height);
+        context.fillStyle = "white"
+        context.fillRect(i * barWidth, SCREEN_HEIGHT - height, Math.max(1, barWidth - 2), height);
     }
 
     animationId = requestAnimationFrame(draw);
